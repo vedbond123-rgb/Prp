@@ -3,26 +3,84 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Will you be mine forever? ❤️</title>
+  <title>Padda ��� A Special Question</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="page">
-    <div class="card" id="card">
-      <h1 class="question">Will you be mine forever? <span class="heart">❤️</span></h1>
+    <div class="scene">
+      <header class="header">
+        <h1 class="brand">For my padda 💕</h1>
+        <button id="musicToggle" class="music-toggle" aria-pressed="false" title="Toggle soft music">♪</button>
+      </header>
 
-      <p class="subtitle">I promise laughter, cozy nights and endless support 💕</p>
+      <!-- Level cards -->
+      <section id="level-1" class="card active" data-level="1" aria-hidden="false">
+        <div class="card-inner">
+          <h2 class="question" data-text="What do you want to recreate first? ❤️"></h2>
+          <div class="choices two-cards">
+            <button class="image-card" data-target="2" data-choice="first-date">
+              <img src="images/first-date.jpg" alt="Our First Date" />
+              <div class="card-caption">📸 Our First Date</div>
+            </button>
 
-      <div class="buttons" id="buttons">
-        <button class="btn btn-yes" id="yesBtn">YES 😍</button>
-        <button class="btn btn-no" id="noBtn">NO 🙈</button>
-      </div>
+            <button class="image-card" data-target="2" data-choice="first-selfie">
+              <img src="images/first-selfie.jpg" alt="Our First Selfie" />
+              <div class="card-caption">🤳 Our First Selfie</div>
+            </button>
+          </div>
+        </div>
+      </section>
 
-      <p class="foot">Tap <strong>YES</strong> if you say yes — the NO button is shy 😅</p>
+      <section id="level-2" class="card" data-level="2" aria-hidden="true">
+        <div class="card-inner">
+          <h2 class="question" data-text="Will you be my Valentine? 💘"></h2>
+          <div class="photo-wrap">
+            <img class="hero-photo" src="images/valentine.jpg" alt="Valentine photo" />
+          </div>
+          <div class="actions">
+            <button id="yes-valentine" class="btn btn-yes" data-target="3">YES 💕</button>
+            <button class="btn btn-no" id="no-valentine" aria-label="No (tries to run away)">NO 🙈</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="level-3" class="card" data-level="3" aria-hidden="true">
+        <div class="card-inner">
+          <h2 class="question" data-text="How do you want your proposal to be? 💍"></h2>
+          <div class="photo-wrap">
+            <img class="hero-photo" src="images/bollywood.jpg" alt="Proposal style photo" />
+          </div>
+          <div class="choices one-row">
+            <button class="style-card" data-style="bollywood" data-target="4">
+              Bollywood Style 🎬✨
+            </button>
+            <button class="style-card" data-style="simple" data-target="4">
+              Simple & Normal 💖
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="level-4" class="card" data-level="4" aria-hidden="true">
+        <div class="card-inner">
+          <h2 class="question" data-text="Will you marry me? 💍❤️"></h2>
+          <div class="photo-wrap">
+            <img class="hero-photo" src="images/final.jpg" alt="Final favorite photo" />
+          </div>
+          <div class="actions">
+            <button id="yes-final" class="btn btn-yes final-yes">YES 😍</button>
+            <button class="btn btn-no" id="no-final" aria-label="No (tries to run away)">NO 🙈</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="hearts-layer" aria-hidden="true"></div>
     </div>
-
-    <footer class="credits">Made with ♥ · Deploy on GitHub Pages / Netlify</footer>
   </main>
+
+  <!-- Optional audio file: place /images/music.mp3 if you want background music -->
+  <audio id="bgMusic" loop src="images/music.mp3"></audio>
 
   <script src="script.js"></script>
 </body>
